@@ -1,0 +1,9 @@
+{
+  "name": "Centum Tools",
+  "description": "A comprehensive suite of 100 essential utilities featuring a modern glass-morphic design. Works completely offline.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
